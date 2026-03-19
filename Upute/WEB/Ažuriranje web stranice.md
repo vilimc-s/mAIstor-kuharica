@@ -6,7 +6,7 @@ Ove upute definiraju osnovna pravila za **upload, preuzimanje i ažuriranje doku
 
 ## 🔐 1. Pristup sustavu
 
-- Pristup source kodu web stranice je putem korisničkih podataka (username + lozinka)
+- Pristup source kodu web stranice je putem korisničkih podataka na adresi https://user.mydataknox.com/hr
 - Podaci za pristup su **povjerljivi** i ne smiju se dijeliti izvan tima
 - Tok prijave je MyDataKnox -> Moje usluge i proizvodi -> Web hosting -> maistor.hr -> Upravljanje datotekama
 - Ovo otvara **cPortal** gdje se nalaze folderi
