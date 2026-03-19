@@ -1,2 +1,2 @@
 Upute vezane uz projekt mAIstor.
-Website: maistor.hr
+Website: [mAIstor](https://www.maistor.hr)
